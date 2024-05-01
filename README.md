@@ -51,6 +51,12 @@ The structure without the lid would look like this:
 
 ## Setting up Raspberry Pi: 
 Follow the video mentioned below to go ahead and setup your Raspberry pi - https://youtu.be/sq5S1MM2Pmo?si=7Ro-i4f8593x3LmK
+
+Navigate to Geany Programmer's Editor and insert the code mentioned above and save the file as a ".py" file and hit on run, it should look like this: 
+![20240430_20h25m28s_grim](https://github.com/itsmfz/GyroLevel/assets/95509101/5b3879a2-c984-48d9-9166-99be620826f2)
+
+The output should appear as a separate text file in the same folder as the code.
+
 ## Functionality
 
 The code is written to detect water levels at two preset intervals. The first interval indicates more frequent checks and these checks will allow us to detect the change in water levels and depending on the conditions, if passed then this will be recorded to the CSV file. The second interval is to record the water levels, and regardless of the condition, the water level will be recorded. As mentioned in the piece of code below.
